@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="310" viewBox="0 0 860 310" role="img" aria-label="tang-ontheway terminal neofetch card (light)">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; }
+      .title { font-size: 12px; fill: #57606a; }
+      .ascii { font-size: 13px; fill: #8250df; white-space: pre; }
+      .user { font-size: 15px; font-weight: 700; fill: #1a7f37; }
+      .sep { font-size: 13px; fill: #afb8c1; }
+      .key { font-size: 13.5px; font-weight: 600; fill: #953800; }
+      .colon { font-size: 13.5px; fill: #57606a; }
+      .val { font-size: 13.5px; fill: #1f2328; }
+      .accent { font-size: 13.5px; font-weight: 600; fill: #0550ae; }
+      .merged { font-size: 13.5px; font-weight: 700; fill: #8250df; }
+      .green { font-size: 13.5px; font-weight: 600; fill: #1a7f37; }
+    </style>
+  </defs>
+
+  <!-- Outer Terminal Window -->
+  <rect x="1" y="1" width="858" height="308" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M1 13 C1 6.37 6.37 1 13 1 L847 1 C853.63 1 859 6.37 859 13 L859 38 L1 38 Z" fill="#f6f8fa"/>
+  <line x1="1" y1="38" x2="859" y2="38" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="22" cy="19.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="19.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="19.5" r="5.5" fill="#27c93f"/>
+  <text x="80" y="23.5" class="mono title">tang-ontheway@github — neofetch --oss</text>
+
+  <!-- Left ASCII Art -->
+  <g class="mono ascii">
+    <text x="38" y="80">    ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄</text>
+    <text x="38" y="99">  ▄█▀               ▀█▄</text>
+    <text x="38" y="118">  █   ╭───────────╮   █</text>
+    <text x="38" y="137">  █   │ &gt;_ AGENT  │   █</text>
+    <text x="38" y="156">  █   │   OSS     │   █</text>
+    <text x="38" y="175">  █   ╰───────────╯   █</text>
+    <text x="38" y="194">  ▀█▄   [=======]   ▄█▀</text>
+    <text x="38" y="213">    ▀▀▀███████████▀▀▀</text>
+    <text x="38" y="232">      ▄▀         ▀▄</text>
+    <text x="58" y="260" fill="#0969da" font-weight="700">tang-ontheway</text>
+  </g>
+
+  <!-- Vertical Divider -->
+  <line x1="275" y1="60" x2="275" y2="282" stroke="#eaeef2" stroke-width="1"/>
+
+  <!-- Right System Info -->
+  <g class="mono">
+    <text x="302" y="76" class="user">tang-ontheway<tspan fill="#1f2328">@</tspan>github</text>
+    <text x="302" y="96" class="sep">──────────────────────────────────────────────────</text>
+
+    <text x="302" y="121"><tspan class="key">Role</tspan><tspan class="colon">:        </tspan><tspan class="accent">AI &amp; LLM Agent Engineer (Intern)</tspan></text>
+    <text x="302" y="146"><tspan class="key">Internships</tspan><tspan class="colon">: </tspan><tspan class="val">京东 JoyInside (实习) → 滴滴 MPT (实习)</tspan></text>
+    <text x="302" y="171"><tspan class="key">Focus</tspan><tspan class="colon">:       </tspan><tspan class="val">Agentic Systems · LLMOps · AI Security · MCP</tspan></text>
+    <text x="302" y="196"><tspan class="key">Languages</tspan><tspan class="colon">:   </tspan><tspan class="val">Python · TypeScript · Rust · Node.js</tspan></text>
+    <text x="302" y="221"><tspan class="key">Merged PRs</tspan><tspan class="colon">:  </tspan><tspan class="merged">7 Merged</tspan><tspan class="val"> (Phoenix, PyRIT, LibreChat, goose...)</tspan></text>
+    <text x="302" y="246"><tspan class="key">Quality</tspan><tspan class="colon">:     </tspan><tspan class="green">100% Regression-Tested &amp; CI-Verified</tspan></text>
+
+    <!-- Terminal Color Palette Swatches -->
+    <rect x="302" y="266" width="26" height="14" rx="3" fill="#cf222e"/>
+    <rect x="334" y="266" width="26" height="14" rx="3" fill="#bc4c00"/>
+    <rect x="366" y="266" width="26" height="14" rx="3" fill="#1a7f37"/>
+    <rect x="398" y="266" width="26" height="14" rx="3" fill="#0969da"/>
+    <rect x="430" y="266" width="26" height="14" rx="3" fill="#8250df"/>
+    <rect x="462" y="266" width="26" height="14" rx="3" fill="#0550ae"/>
+  </g>
+</svg>

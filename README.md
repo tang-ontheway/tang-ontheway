@@ -1,54 +1,78 @@
 <div align="center">
 
-# 👨‍💻 Hi there, I'm tang-ontheway
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/neofetch-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/neofetch-light.svg">
+  <img alt="tang-ontheway terminal neofetch" src="./assets/neofetch-dark.svg" width="860">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=AI+%26+LLM+Agent+Engineer;Active+Open-Source+Contributor;Building+reliable+autonomous+systems&center=true&width=520&height=50&color=2563EB" alt="Typing SVG" />
-
-<p align="center">
-  <img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=social" alt="GitHub Followers" />
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=gray&right_color=blue" alt="Visitor Count" />
-</p>
-
----
-
-### 🌟 About Me
-
-- 🔭 Passionate about **Agentic Systems**, **LLM Infrastructure**, and **Developer Tooling**.
-- 🛠️ Actively contributing to high-impact open-source projects including **[Goose](https://github.com/aaif-goose/goose)**, **[LibreChat](https://github.com/LibreChat-AI/LibreChat)**, **[Cline](https://github.com/cline/cline)**, **[LiteLLM](https://github.com/BerriAI/litellm)**, and **[Google ADK](https://github.com/google/adk-python)**.
-- ⚡ Focus: Agent Protocol (ACP/MCP), Tool Calling, Streaming Optimization, and Production Reliability.
-
----
-
-### 🛠️ Tech Stack & Skills
+<br/>
+<br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-</p>
-
----
-
-### 🏆 Open Source Highlights & Merged PRs
-
-| Project | Pull Request | Impact / Topic |
-| :--- | :--- | :--- |
-| **[aaif-goose/goose](https://github.com/aaif-goose/goose)** | [#13531](https://github.com/aaif-goose/goose/pull/13531) | Symlinked skill resource loader support |
-| **[aaif-goose/goose](https://github.com/aaif-goose/goose)** | [#13385](https://github.com/aaif-goose/goose/pull/13385) | Closed stdout EPIPE / broken pipe handling |
-| **[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)** | [#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206) | Skill creation modal vertical scroll usability |
-| **[LibreChat-AI/agents](https://github.com/LibreChat-AI/agents)** | [#685](https://github.com/LibreChat-AI/agents/pull/685) | OpenRouter token usage deduplication & provider fix |
-
----
-
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://stats.justsong.cn/api/github?username=tang-ontheway" alt="tang-ontheway GitHub Stats" />
+  <a href="https://github.com/tang-ontheway?tab=followers">
+    <img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" />
+  </a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged">
+    <img src="https://img.shields.io/badge/Merged_OSS_PRs-7-8957e5?style=flat-square&logo=github" alt="Merged OSS PRs" />
+  </a>
+  <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
 
 </div>
+
+---
+
+### `>_ $ cat internships.log`
+
+```text
+[实习 / Intern] 滴滴 MPT        (Current / Recent)
+[实习 / Intern] 京东 JoyInside  (Previous)
+```
+
+> 专注方向：**Agentic Systems** · **LLMOps** · **AI 安全评测** · **MCP / ACP 协议** · **系统可靠性与工程质量**
+
+---
+
+### `>_ $ gh pr list --author tang-ontheway --state merged`
+
+| 合并日期 | 仓库 & PR | 类别 / 语言 | 核心贡献 |
+| :--- | :--- | :--- | :--- |
+| `2026-12-02` | **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** | `LLMOps / Python` | 在 `UsersDataLoader` 与 `VersionAuthorsDataLoader` 中通过 `load_only` 限制用户表查询列，避免加载多余敏感字段并优化查询性能 |
+| `2026-12-02` | **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** | `AI 安全评测 / Python` | 将 `PDFConverter` 中的阻塞式 PDF 生成与叠加操作移出 `asyncio` 事件循环，避免并发任务卡顿 |
+| `2026-11-16` | **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** | `AI 应用 / TypeScript` | 修复技能创建弹窗内容溢出时无法垂直滚动的 UI 问题 |
+| `2026-11-16` | **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** | `Agent 框架 / TypeScript` | 修复 OpenRouter 流式返回中 `response_metadata.usage` 被重复统计的问题并保留 `provider` 字段 |
+| `2026-11-16` | **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** | `Coding Agent / Rust` | 修复软链接（symlink）目录下技能支持文件（supporting files）无法加载的问题 |
+| `2026-11-13` | **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** | `Coding Agent / Rust` | 修复导出会话时下游 `stdout` 管道提前关闭导致的 broken pipe panic |
+| `2026-11-04` | **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** | `Web / Test` | 补充回归测试断言 Config 表单仅渲染单个 engine card |
+
+<details>
+<summary>🔄 自动同步最新 Merged PR 动态（GitHub Actions 每日更新）</summary>
+
+<!--START_SECTION:recent-merged-prs-->
+- `2026-12-02` · **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** — Limit `UsersDataLoader` & `VersionAuthorsDataLoader` columns via `load_only`
+- `2026-12-02` · **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** — Offload blocking PDF generation in `PDFConverter` from `asyncio` event loop
+- `2026-11-16` · **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** — Fix skill creation modal vertical scroll usability
+- `2026-11-16` · **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** — Deduplicate OpenRouter streaming `response_metadata.usage` & preserve `provider`
+- `2026-11-16` · **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** — Support loading supporting files in symlinked skill directories
+- `2026-11-13` · **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** — Handle closed `stdout` EPIPE / broken pipe gracefully on session export
+- `2026-11-04` · **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** — Add regression test asserting Config form renders a single engine card
+<!--END_SECTION:recent-merged-prs-->
+
+</details>
+
+---
+
+### `>_ $ echo $TECH_STACK`
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
