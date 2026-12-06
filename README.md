@@ -7,15 +7,10 @@
 </picture>
 
 <br/>
-<br/>
 
 <p align="center">
-  <a href="https://github.com/tang-ontheway?tab=followers">
-    <img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" />
-  </a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged">
-    <img src="https://img.shields.io/badge/Merged_OSS_PRs-7-8957e5?style=flat-square&logo=github" alt="Merged OSS PRs" />
-  </a>
+  <a href="https://github.com/tang-ontheway?tab=followers"><img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Merged_OSS_PRs-7-8957e5?style=flat-square&logo=github" alt="Merged OSS PRs" /></a>
   <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
@@ -37,18 +32,20 @@
 
 ### `>_ $ gh pr list --author tang-ontheway --state merged`
 
-| 合并日期 | 仓库 & PR | 类别 / 语言 | 核心贡献 |
+| 日期 | 仓库 & PR | 领域 / 语言 | 核心贡献 |
 | :--- | :--- | :--- | :--- |
-| `2026-12-02` | **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** | `LLMOps / Python` | 在 `UsersDataLoader` 与 `VersionAuthorsDataLoader` 中通过 `load_only` 限制用户表查询列，避免加载多余敏感字段并优化查询性能 |
-| `2026-12-02` | **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** | `AI 安全评测 / Python` | 将 `PDFConverter` 中的阻塞式 PDF 生成与叠加操作移出 `asyncio` 事件循环，避免并发任务卡顿 |
-| `2026-11-16` | **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** | `AI 应用 / TypeScript` | 修复技能创建弹窗内容溢出时无法垂直滚动的 UI 问题 |
-| `2026-11-16` | **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** | `Agent 框架 / TypeScript` | 修复 OpenRouter 流式返回中 `response_metadata.usage` 被重复统计的问题并保留 `provider` 字段 |
-| `2026-11-16` | **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** | `Coding Agent / Rust` | 修复软链接（symlink）目录下技能支持文件（supporting files）无法加载的问题 |
-| `2026-11-13` | **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** | `Coding Agent / Rust` | 修复导出会话时下游 `stdout` 管道提前关闭导致的 broken pipe panic |
-| `2026-11-04` | **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** | `Web / Test` | 补充回归测试断言 Config 表单仅渲染单个 engine card |
+| <code>2026&#8209;12&#8209;02</code> | **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** | LLMOps<br/>`Python` | 在 `UsersDataLoader` 与 `VersionAuthorsDataLoader` 中通过 `load_only` 限制用户表查询列，避免加载多余敏感字段并优化查询性能 |
+| <code>2026&#8209;12&#8209;02</code> | **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** | AI&nbsp;安全评测<br/>`Python` | 将 `PDFConverter` 中的阻塞式 PDF 生成与叠加操作移出 `asyncio` 事件循环，避免并发任务卡顿 |
+| <code>2026&#8209;11&#8209;16</code> | **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** | AI&nbsp;应用<br/>`TypeScript` | 修复技能创建弹窗内容溢出时无法垂直滚动的 UI 问题 |
+| <code>2026&#8209;11&#8209;16</code> | **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** | Agent&nbsp;框架<br/>`TypeScript` | 修复 OpenRouter 流式返回中 `response_metadata.usage` 被重复统计的问题并保留 `provider` 字段 |
+| <code>2026&#8209;11&#8209;16</code> | **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** | Coding&nbsp;Agent<br/>`Rust` | 修复软链接（symlink）目录下技能支持文件（supporting files）无法加载的问题 |
+| <code>2026&#8209;11&#8209;13</code> | **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** | Coding&nbsp;Agent<br/>`Rust` | 修复导出会话时下游 `stdout` 管道提前关闭导致的 broken pipe panic |
+| <code>2026&#8209;11&#8209;04</code> | **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** | Web<br/>`Test` | 补充回归测试断言 Config 表单仅渲染单个 engine card |
 
 <details>
 <summary>🔄 自动同步最新 Merged PR 动态（GitHub Actions 每日更新）</summary>
+
+<br/>
 
 <!--START_SECTION:recent-merged-prs-->
 - `2026-12-02` · **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** — Limit `UsersDataLoader` & `VersionAuthorsDataLoader` columns via `load_only`
@@ -76,3 +73,13 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tang-ontheway/tang-ontheway/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tang-ontheway/tang-ontheway/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/tang-ontheway/tang-ontheway/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
