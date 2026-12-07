@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/tang-ontheway?tab=followers"><img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Merged_OSS_PRs-7-8957e5?style=flat-square&logo=github" alt="Merged OSS PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Merged_OSS_PRs-10-8957e5?style=flat-square&logo=github" alt="Merged OSS PRs" /></a>
   <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
@@ -48,13 +48,16 @@
 <br/>
 
 <!--START_SECTION:recent-merged-prs-->
-- `2026-12-02` · **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** — Limit `UsersDataLoader` & `VersionAuthorsDataLoader` columns via `load_only`
-- `2026-12-02` · **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** — Offload blocking PDF generation in `PDFConverter` from `asyncio` event loop
-- `2026-11-16` · **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** — Fix skill creation modal vertical scroll usability
-- `2026-11-16` · **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** — Deduplicate OpenRouter streaming `response_metadata.usage` & preserve `provider`
-- `2026-11-16` · **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** — Support loading supporting files in symlinked skill directories
-- `2026-11-13` · **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** — Handle closed `stdout` EPIPE / broken pipe gracefully on session export
-- `2026-11-04` · **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** — Add regression test asserting Config form renders a single engine card
+- `2026-12-02` · **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** — fix(api): restrict user columns loaded in UsersDataLoader and VersionAuthorsDataLoader
+- `2026-12-02` · **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** — fix(converter): run PDF generation and overlay off the event loop in PDFConverter
+- `2026-11-16` · **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** — fix(skills): enable vertical scroll on skill creation dialogs
+- `2026-11-16` · **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** — fix(openrouter): avoid double-counting response_metadata.usage and preserve provider
+- `2026-11-16` · **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** — fix(skills): load supporting files for skills under symlinked directories
+- `2026-11-13` · **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** — fix(cli): handle a closed stdout pipe when exporting a session
+- `2026-11-04` · **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** — test(web): assert the Config form renders exactly one engine card
+- `2026-09-23` · **[lfhy/cloud-volume#7](https://github.com/lfhy/cloud-volume/pull/7)** — feat(android): 移动端列表基线对齐与百度网盘式两态选择模型
+- `2026-09-17` · **[housiqi19990807-a11y/cloud-volume#1](https://github.com/housiqi19990807-a11y/cloud-volume/pull/1)** — feat(android): 移动端列表基线对齐与百度网盘式两态选择模型
+- `2026-08-29` · **[lfhy/cloud-volume#5](https://github.com/lfhy/cloud-volume/pull/5)** — Feat android integrated
 <!--END_SECTION:recent-merged-prs-->
 
 </details>
