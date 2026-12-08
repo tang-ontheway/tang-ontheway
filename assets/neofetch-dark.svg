@@ -77,7 +77,7 @@
     <text x="406" y="196" class="val">Python · TypeScript · Rust · Node.js</text>
 
     <text x="296" y="222" class="key">Merged PRs</text>
-    <text x="406" y="222"><tspan class="merged">10 Merged</tspan><tspan class="val"> (Phoenix, PyRIT, LibreChat, goose...)</tspan></text>
+    <text x="406" y="222"><tspan class="merged">12 Merged</tspan><tspan class="val"> (Phoenix, PyRIT, LibreChat, goose...)</tspan></text>
 
     <text x="296" y="248" class="key">Quality</text>
     <text x="406" y="248" class="green">100% Regression-Tested &amp; CI-Verified</text>
