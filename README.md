@@ -34,6 +34,10 @@
 
 | 日期 | 仓库 & PR | 领域 / 语言 | 核心贡献 |
 | :--- | :--- | :--- | :--- |
+| <code>2026&#8209;12&#8209;16</code> | **[duckdb/duckdb#30453](https://github.com/duckdb/duckdb/pull/30453)** | 数据库引擎<br/>`C++` | 修复 `LogicalPlanStatement` 下 `query_sql` 为空时 Profiler 无法渲染节点树的问题 |
+| <code>2026&#8209;12&#8209;10</code> | **[strands-agents/harness-sdk#6968](https://github.com/strands-agents/harness-sdk/pull/6968)** | Agent&nbsp;SDK<br/>`Rust` | 修复 `KeywordSearchStrategy` 无法匹配英文词形变化（inflected forms）的检索问题 |
+| <code>2026&#8209;12&#8209;08</code> | **[aaif-goose/goose#14079](https://github.com/aaif-goose/goose/pull/14079)** | Coding&nbsp;Agent<br/>`Rust` | 修复 Anthropic 适配器在 MCP 工具缺少 `description` 时发送空字段导致报错的问题 |
+| <code>2026&#8209;12&#8209;08</code> | **[aaif-goose/goose#13683](https://github.com/aaif-goose/goose/pull/13683)** | Coding&nbsp;Agent<br/>`Rust` | 在 `ThinkingContentBlock` 与回放链路中保留 reasoning item `id`，修复 Responses API 推理回放 |
 | <code>2026&#8209;12&#8209;02</code> | **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** | LLMOps<br/>`Python` | 在 `UsersDataLoader` 与 `VersionAuthorsDataLoader` 中通过 `load_only` 限制用户表查询列，避免加载多余敏感字段并优化查询性能 |
 | <code>2026&#8209;12&#8209;02</code> | **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** | AI&nbsp;安全评测<br/>`Python` | 将 `PDFConverter` 中的阻塞式 PDF 生成与叠加操作移出 `asyncio` 事件循环，避免并发任务卡顿 |
 | <code>2026&#8209;11&#8209;16</code> | **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** | AI&nbsp;应用<br/>`TypeScript` | 修复技能创建弹窗内容溢出时无法垂直滚动的 UI 问题 |
@@ -72,6 +76,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
