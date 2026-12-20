@@ -74,10 +74,10 @@
     <text x="406" y="170" class="val">Agentic Systems · LLMOps · AI Security · MCP</text>
 
     <text x="296" y="196" class="key">Languages</text>
-    <text x="406" y="196" class="val">Python · TypeScript · Rust · C++</text>
+    <text x="406" y="196" class="val">Python · C++ · Rust · TypeScript</text>
 
-    <text x="296" y="222" class="key">Merged PRs</text>
-    <text x="406" y="222"><tspan class="merged">14 Merged</tspan><tspan class="val"> (DuckDB, Phoenix, PyRIT, goose...)</tspan></text>
+    <text x="296" y="222" class="key">Accepted PRs</text>
+    <text x="406" y="222"><tspan class="merged">19 Landed</tspan><tspan class="val"> (Google · Microsoft · DuckDB · Goose...)</tspan></text>
 
     <text x="296" y="248" class="key">Quality</text>
     <text x="406" y="248" class="green">100% Regression-Tested &amp; CI-Verified</text>

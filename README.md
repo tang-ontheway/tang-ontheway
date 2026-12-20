@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/tang-ontheway?tab=followers"><img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Merged_OSS_PRs-14-8957e5?style=flat-square&logo=github" alt="Merged OSS PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-19-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
   <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
@@ -26,28 +26,30 @@
 [实习 / Intern] 京东 JoyInside  (Previous)
 ```
 
-> 专注方向：**Agentic Systems** · **LLMOps** · **AI 安全评测** · **MCP / ACP 协议** · **系统可靠性与工程质量**
+> 专注方向：**Agentic Systems** · **LLMOps** · **AI 安全评测** · **数据库/推理基础设施** · **MCP / ACP 协议**
 
 ---
 
-### `>_ $ gh pr list --author tang-ontheway --state merged`
+### `>_ $ gh pr list --author tang-ontheway --tier top-oss`
 
-| 日期 | 仓库 & PR | 领域 / 语言 | 核心贡献 |
+> 优先展示 **Google、Microsoft、DuckDB、AWS Strands、Goose、LibreChat、Arize Phoenix、Letta** 等顶流大厂及行业核心开源项目的已合入 PR（含 Google Copybara 内部合入及 Maintainer 保留 Author/Co-Author 署名合入）。
+
+| 机构 / 项目 | 仓库 & PR | 领域 / 语言 | 核心贡献 |
 | :--- | :--- | :--- | :--- |
-| <code>2026&#8209;12&#8209;16</code> | **[duckdb/duckdb#30453](https://github.com/duckdb/duckdb/pull/30453)** | 数据库引擎<br/>`C++` | 修复 `LogicalPlanStatement` 下 `query_sql` 为空时 Profiler 无法渲染节点树的问题 |
-| <code>2026&#8209;12&#8209;10</code> | **[strands-agents/harness-sdk#6968](https://github.com/strands-agents/harness-sdk/pull/6968)** | Agent&nbsp;SDK<br/>`Rust` | 修复 `KeywordSearchStrategy` 无法匹配英文词形变化（inflected forms）的检索问题 |
-| <code>2026&#8209;12&#8209;08</code> | **[aaif-goose/goose#14079](https://github.com/aaif-goose/goose/pull/14079)** | Coding&nbsp;Agent<br/>`Rust` | 修复 Anthropic 适配器在 MCP 工具缺少 `description` 时发送空字段导致报错的问题 |
-| <code>2026&#8209;12&#8209;08</code> | **[aaif-goose/goose#13683](https://github.com/aaif-goose/goose/pull/13683)** | Coding&nbsp;Agent<br/>`Rust` | 在 `ThinkingContentBlock` 与回放链路中保留 reasoning item `id`，修复 Responses API 推理回放 |
-| <code>2026&#8209;12&#8209;02</code> | **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** | LLMOps<br/>`Python` | 在 `UsersDataLoader` 与 `VersionAuthorsDataLoader` 中通过 `load_only` 限制用户表查询列，避免加载多余敏感字段并优化查询性能 |
-| <code>2026&#8209;12&#8209;02</code> | **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)** | AI&nbsp;安全评测<br/>`Python` | 将 `PDFConverter` 中的阻塞式 PDF 生成与叠加操作移出 `asyncio` 事件循环，避免并发任务卡顿 |
-| <code>2026&#8209;11&#8209;16</code> | **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)** | AI&nbsp;应用<br/>`TypeScript` | 修复技能创建弹窗内容溢出时无法垂直滚动的 UI 问题 |
-| <code>2026&#8209;11&#8209;16</code> | **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** | Agent&nbsp;框架<br/>`TypeScript` | 修复 OpenRouter 流式返回中 `response_metadata.usage` 被重复统计的问题并保留 `provider` 字段 |
-| <code>2026&#8209;11&#8209;16</code> | **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** | Coding&nbsp;Agent<br/>`Rust` | 修复软链接（symlink）目录下技能支持文件（supporting files）无法加载的问题 |
-| <code>2026&#8209;11&#8209;13</code> | **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** | Coding&nbsp;Agent<br/>`Rust` | 修复导出会话时下游 `stdout` 管道提前关闭导致的 broken pipe panic |
-| <code>2026&#8209;11&#8209;04</code> | **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** | Web<br/>`Test` | 补充回归测试断言 Config 表单仅渲染单个 engine card |
+| **Google** | **[google/adk-python#8175](https://github.com/google/adk-python/pull/8175)**<br/><sub>Copybara 合入 · `8b49307`</sub> | Agent&nbsp;框架<br/>`Python` | 修复 `FsspecArtifactService` 未拒绝层级路径命名冲突的问题 |
+| **Google** | **[google/adk-python#8044](https://github.com/google/adk-python/pull/8044)**<br/><sub>Copybara 合入 · `c557140`</sub> | Agent&nbsp;框架<br/>`Python` | 将 OAuth2 code exchange 改为异步 `await`，避免阻塞事件循环 |
+| **Microsoft** | **[microsoft/PyRIT#4335](https://github.com/microsoft/PyRIT/pull/4335)**<br/><sub>Merged · 2026-12-02</sub> | AI&nbsp;安全评测<br/>`Python` | 将 `PDFConverter` 阻塞式 PDF 生成与叠加移出 `asyncio` 事件循环，消除并发卡顿 |
+| **DuckDB**<br/><sub>44k+ ★</sub> | **[duckdb/duckdb#30453](https://github.com/duckdb/duckdb/pull/30453)**<br/><sub>Merged · 2026-12-16</sub> | 数据库引擎<br/>`C++` | 修复 `LogicalPlanStatement` 下 `query_sql` 为空时 Profiler 无法渲染节点树的问题 |
+| **AWS Strands**<br/><sub>9.5k+ ★</sub> | **[strands-agents/harness-sdk#6968](https://github.com/strands-agents/harness-sdk/pull/6968)**<br/><sub>Merged · 2026-12-10</sub> | Agent&nbsp;SDK<br/>`Rust` | 修复 `KeywordSearchStrategy` 无法匹配英文词形变化（inflected forms）的检索问题 |
+| **Goose**<br/><sub>57k+ ★</sub> | **[aaif-goose/goose#14079](https://github.com/aaif-goose/goose/pull/14079)**<br/>**[aaif-goose/goose#13683](https://github.com/aaif-goose/goose/pull/13683)**<br/>**[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)**<br/>**[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** | Coding&nbsp;Agent<br/>`Rust` | 累计 **4 个 Merged PR**：Anthropic MCP 空 description 兼容、Responses API reasoning `id` 保留回放、symlink 技能文件加载、导出会话 `stdout` EPIPE 防 panic |
+| **LibreChat**<br/><sub>48k+ ★</sub> | **[LibreChat-AI/LibreChat#18206](https://github.com/LibreChat-AI/LibreChat/pull/18206)**<br/>**[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)**<br/>**[LibreChat-AI/LibreChat#19067](https://github.com/LibreChat-AI/LibreChat/pull/19067)** <sub>Co-Author</sub><br/>**[LibreChat-AI/LibreChat#18204](https://github.com/LibreChat-AI/LibreChat/pull/18204)** <sub>Co-Author</sub><br/>**[LibreChat-AI/agents#760](https://github.com/LibreChat-AI/agents/pull/760)** · **[#758](https://github.com/LibreChat-AI/agents/pull/758)** <sub>Rebased</sub> | AI&nbsp;平台 / Agent<br/>`TypeScript` | 累计 **6 个已合入 PR**：OpenRouter 流式 usage 去重、批量工具调用顺序控制、`tool_search` 状态上报、MCP 指令回退、权限加载竞态及弹窗滚动修复 |
+| **Arize Phoenix**<br/><sub>12k+ ★</sub> | **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)**<br/><sub>Merged · 2026-12-02</sub> | LLMOps<br/>`Python` | 在 `UsersDataLoader` 与 `VersionAuthorsDataLoader` 中通过 `load_only` 限制查询列，避免加载多余敏感字段并优化查询性能 |
+| **Letta (MemGPT)** | **[letta-ai/letta-code#5750](https://github.com/letta-ai/letta-code/pull/5750)** <sub>Co-Author · `#5943`</sub><br/>**[letta-ai/letta-code#5519](https://github.com/letta-ai/letta-code/pull/5519)** <sub>Co-Author · `#5940`</sub> | Stateful&nbsp;Agent<br/>`TypeScript` | 累计 **2 个已合入 PR**：只读 `turn-finished` 检查无锁快路径性能优化、本地会话搜索相关性排序与分页修复 |
+
+> ⚡ **近期已获 Maintainer Approved（待合入）**：**NVIDIA** — **[NVIDIA/TensorRT-LLM#24161](https://github.com/NVIDIA/TensorRT-LLM/pull/24161)**（`CUDA / C++`，量化 kernel full-warp fast path 性能优化）
 
 <details>
-<summary>🔄 自动同步最新 Merged PR 动态（GitHub Actions 每日更新）</summary>
+<summary>🔄 完整自动同步记录（GitHub Actions 每日更新，含其余外部 Merged PR）</summary>
 
 <br/>
 
@@ -74,9 +76,9 @@
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />

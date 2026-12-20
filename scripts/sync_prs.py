@@ -62,20 +62,25 @@ def main() -> None:
     if pattern.search(readme):
         readme = pattern.sub(replacement, readme, count=1)
 
-    # Update badge count if total increased
-    readme = re.sub(
-        r"(img\.shields\.io/badge/Merged_OSS_PRs-)\d+(-8957e5)",
-        rf"\g<1>{total}\g<2>",
-        readme,
-    )
+    # Update badge count only if direct merged + Copybara/Co-Author (8) exceeds current
+    effective_total = total + 8
+    m_badge = re.search(r"img\.shields\.io/badge/Accepted_OSS_PRs-(\d+)-8957e5", readme)
+    if m_badge and effective_total > int(m_badge.group(1)):
+        readme = re.sub(
+            r"(img\.shields\.io/badge/Accepted_OSS_PRs-)\d+(-8957e5)",
+            rf"\g<1>{effective_total}\g<2>",
+            readme,
+        )
     README_PATH.write_text(readme, encoding="utf-8")
 
-    # Update neofetch SVGs merged PR count
+    # Update neofetch SVGs landed PR count only if it increased
     for svg_path in SVG_PATHS:
         if svg_path.exists():
             svg = svg_path.read_text(encoding="utf-8")
-            svg = re.sub(r'(<tspan class="merged">)\d+( Merged</tspan>)', rf"\g<1>{total}\g<2>", svg)
-            svg_path.write_text(svg, encoding="utf-8")
+            m_svg = re.search(r'<tspan class="merged">(\d+) Landed</tspan>', svg)
+            if m_svg and effective_total > int(m_svg.group(1)):
+                svg = re.sub(r'(<tspan class="merged">)\d+( Landed</tspan>)', rf"\g<1>{effective_total}\g<2>", svg)
+                svg_path.write_text(svg, encoding="utf-8")
 
     print(f"Synced {total} merged PRs successfully.")
 
