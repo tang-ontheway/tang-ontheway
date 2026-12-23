@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/tang-ontheway?tab=followers"><img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-22-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-24-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
   <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
@@ -54,6 +54,8 @@
 <br/>
 
 <!--START_SECTION:recent-merged-prs-->
+- `2026-12-22` · **[LibreChat-AI/LibreChat#20140](https://github.com/LibreChat-AI/LibreChat/pull/20140)** — fix(skills): upload bundled files for manual and always-apply primed skills on the turn they are primed
+- `2026-12-22` · **[LibreChat-AI/LibreChat#19206](https://github.com/LibreChat-AI/LibreChat/pull/19206)** — fix(api): resolve Windows path and fixture portability issues in staticCache and Legacy API tests
 - `2026-12-16` · **[duckdb/duckdb#30453](https://github.com/duckdb/duckdb/pull/30453)** — Profiler: render profiling node tree when query_sql is empty (LogicalPlanStatement)
 - `2026-12-10` · **[strands-agents/harness-sdk#6968](https://github.com/strands-agents/harness-sdk/pull/6968)** — fix(storage): match inflected English word forms in KeywordSearchStrategy (Rust)
 - `2026-12-08` · **[aaif-goose/goose#13683](https://github.com/aaif-goose/goose/pull/13683)** — fix(responses): preserve reasoning item id in ThinkingContentBlock and replay
@@ -64,8 +66,6 @@
 - `2026-11-16` · **[LibreChat-AI/agents#685](https://github.com/LibreChat-AI/agents/pull/685)** — fix(openrouter): avoid double-counting response_metadata.usage and preserve provider
 - `2026-11-16` · **[aaif-goose/goose#13531](https://github.com/aaif-goose/goose/pull/13531)** — fix(skills): load supporting files for skills under symlinked directories
 - `2026-11-13` · **[aaif-goose/goose#13385](https://github.com/aaif-goose/goose/pull/13385)** — fix(cli): handle a closed stdout pipe when exporting a session
-- `2026-11-04` · **[career-ops-hq/career-ops#6468](https://github.com/career-ops-hq/career-ops/pull/6468)** — test(web): assert the Config form renders exactly one engine card
-- `2026-09-23` · **[lfhy/cloud-volume#7](https://github.com/lfhy/cloud-volume/pull/7)** — feat(android): 移动端列表基线对齐与百度网盘式两态选择模型
 <!--END_SECTION:recent-merged-prs-->
 
 </details>
