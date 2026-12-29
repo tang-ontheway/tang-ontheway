@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/tang-ontheway?tab=followers"><img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-29-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-31-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
   <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
@@ -54,6 +54,8 @@
 <br/>
 
 <!--START_SECTION:recent-merged-prs-->
+- `2026-12-29` · **[NVIDIA/TensorRT-LLM#24513](https://github.com/NVIDIA/TensorRT-LLM/pull/24513)** — [#24498][fix] Guard empty CP ranks in IsLse=false path of helixKernels.cu
+- `2026-12-28` · **[stablyai/orca#89412](https://github.com/stablyai/orca/pull/89412)** — fix(git): keep migrating fork remotes after a config write fails
 - `2026-12-24` · **[stablyai/orca#80595](https://github.com/stablyai/orca/pull/80595)** — fix(bots): close a settled side chat that was loaded after a restart
 - `2026-12-23` · **[LibreChat-AI/agents#759](https://github.com/LibreChat-AI/agents/pull/759)** — fix(subagent): preserve native modelCallRunId and seq in SubagentUsageEvent
 - `2026-12-23` · **[LibreChat-AI/agents#882](https://github.com/LibreChat-AI/agents/pull/882)** — fix: share the stream tick budget across whole reasoning deltas
@@ -64,8 +66,6 @@
 - `2026-12-16` · **[duckdb/duckdb#30453](https://github.com/duckdb/duckdb/pull/30453)** — Profiler: render profiling node tree when query_sql is empty (LogicalPlanStatement)
 - `2026-12-10` · **[strands-agents/harness-sdk#6968](https://github.com/strands-agents/harness-sdk/pull/6968)** — fix(storage): match inflected English word forms in KeywordSearchStrategy (Rust)
 - `2026-12-08` · **[aaif-goose/goose#13683](https://github.com/aaif-goose/goose/pull/13683)** — fix(responses): preserve reasoning item id in ThinkingContentBlock and replay
-- `2026-12-08` · **[aaif-goose/goose#14079](https://github.com/aaif-goose/goose/pull/14079)** — fix(anthropic): omit description field when MCP tool has no description
-- `2026-12-02` · **[Arize-ai/phoenix#18105](https://github.com/Arize-ai/phoenix/pull/18105)** — fix(api): restrict user columns loaded in UsersDataLoader and VersionAuthorsDataLoader
 <!--END_SECTION:recent-merged-prs-->
 
 </details>
