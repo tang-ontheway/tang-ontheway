@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/tang-ontheway?tab=followers"><img src="https://img.shields.io/github/followers/tang-ontheway?label=Follow&style=flat-square&color=1f6feb" alt="GitHub Followers" /></a>
-  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-32-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
+  <a href="https://github.com/pulls?q=is%3Apr+author%3Atang-ontheway+is%3Amerged"><img src="https://img.shields.io/badge/Accepted_OSS_PRs-34-8957e5?style=flat-square&logo=github" alt="Accepted OSS PRs" /></a>
   <img src="https://img.shields.io/badge/Intern-京东_JoyInside_→_滴滴_MPT-238636?style=flat-square" alt="Internships" />
   <img src="https://visitor-badge.laobi.icu/badge?page_id=tang-ontheway.tang-ontheway&left_color=30363d&right_color=1f6feb" alt="Visitor Count" />
 </p>
@@ -54,6 +54,8 @@
 <br/>
 
 <!--START_SECTION:recent-merged-prs-->
+- `2026-12-31` · **[trpc-group/trpc-agent-go#2963](https://github.com/trpc-group/trpc-agent-go/pull/2963)** — tool/webfetch: handle mixed-case HTTP media types
+- `2026-12-30` · **[tirth8205/code-review-graph#1368](https://github.com/tirth8205/code-review-graph/pull/1368)** — fix(csharp): keep constructor calls unresolved when only the wrong arity remains
 - `2026-12-30` · **[trpc-group/trpc-agent-go#2949](https://github.com/trpc-group/trpc-agent-go/pull/2949)** — tool/arxivsearch: advance by the actual length of short result pages
 - `2026-12-29` · **[NVIDIA/TensorRT-LLM#24513](https://github.com/NVIDIA/TensorRT-LLM/pull/24513)** — [#24498][fix] Guard empty CP ranks in IsLse=false path of helixKernels.cu
 - `2026-12-28` · **[stablyai/orca#89412](https://github.com/stablyai/orca/pull/89412)** — fix(git): keep migrating fork remotes after a config write fails
@@ -64,8 +66,6 @@
 - `2026-12-23` · **[LibreChat-AI/agents#878](https://github.com/LibreChat-AI/agents/pull/878)** — fix(events): dispatch each stream chunk once across composed handlers
 - `2026-12-22` · **[LibreChat-AI/LibreChat#20140](https://github.com/LibreChat-AI/LibreChat/pull/20140)** — fix(skills): upload bundled files for manual and always-apply primed skills on the turn they are primed
 - `2026-12-22` · **[LibreChat-AI/LibreChat#19206](https://github.com/LibreChat-AI/LibreChat/pull/19206)** — fix(api): resolve Windows path and fixture portability issues in staticCache and Legacy API tests
-- `2026-12-16` · **[duckdb/duckdb#30453](https://github.com/duckdb/duckdb/pull/30453)** — Profiler: render profiling node tree when query_sql is empty (LogicalPlanStatement)
-- `2026-12-10` · **[strands-agents/harness-sdk#6968](https://github.com/strands-agents/harness-sdk/pull/6968)** — fix(storage): match inflected English word forms in KeywordSearchStrategy (Rust)
 <!--END_SECTION:recent-merged-prs-->
 
 </details>
